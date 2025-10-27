@@ -114,14 +114,17 @@ Granger_Analytics/
    cd Granger_Analytics/Portfolio/Python_Data_Cleaning
 
 2. Activate your virtual environment:
-
+   ```bash
    env\Scripts\activate
 
 3. Run the Script:
-
+   ```bash
    python analyze_sales_data.py
 
 4. Check the output visualizations in the same directory.
+
+
+
 
 
 
