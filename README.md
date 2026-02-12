@@ -3,7 +3,7 @@
 **Author:** Chiedozie Charles Chigboh  
 **Email:** [chigboh@gmail.com](mailto:chigboh@gmail.com)  
 **GitHub:** [github.com/dokenjuro](https://github.com/dokenjuro)  
-**Role Focus:** Business Analyst | Data-Driven Decision Support | AI & Analytics Enthusiast
+**Role Focus:** Business Analyst | Data-Driven Decision Support | Structured Analysis & Evaluation
 
 ---
 
